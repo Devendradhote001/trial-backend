@@ -8,7 +8,7 @@ let app = express();
 
 app.use(
   cors({
-    origin: "http://localhost:5173",
+    origin: "https://trial-frontend-three.vercel.app/",
     credentials: true,
   })
 );
