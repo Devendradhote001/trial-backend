@@ -77,7 +77,7 @@ let loginController = async (req, res) => {
     });
 
     res.cookie("token", token, {
-      sameSite: "lax",
+      sameSite: "none",
     });
 
     return res.status(200).json({
