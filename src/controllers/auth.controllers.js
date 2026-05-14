@@ -77,7 +77,10 @@ let loginController = async (req, res) => {
     });
 
     res.cookie("token", token, {
-      sameSite: "none",
+      sameSite: "lax",
+      httpOnly: true,
+      secure: true,
+      maxAge: 60 * 60 * 1000,
     });
 
     return res.status(200).json({
