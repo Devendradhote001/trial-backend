@@ -76,7 +76,9 @@ let loginController = async (req, res) => {
       expiresIn: "1h",
     });
 
-    res.cookie("token", token);
+    res.cookie("token", token, {
+      sameSite: "lax",
+    });
 
     return res.status(200).json({
       message: "user loggedin successfully",
